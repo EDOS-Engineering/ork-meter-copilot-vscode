@@ -1,7 +1,7 @@
 # Ork Meter for GitHub Copilot in VS Code
 
-Public runtime distribution for the Ork Meter plugin for GitHub Copilot in
-VS Code. This repository holds no product source. It pins one reviewed runtime
+Public runtime distribution for the Ork Meter plugin for GitHub Copilot in VS Code.
+This repository holds no product source. It pins one reviewed runtime
 release, by SHA-256, for each supported platform.
 
 The first runtime pin is pending release review. Until `release.json` lands
@@ -9,9 +9,9 @@ here, this repository has nothing to install.
 
 ## What a pin is
 
-A runtime release is one self-contained binary per platform (macOS and Linux
-on amd64 and arm64, Windows on amd64), built from private source. The release
-operator delivers each version as immutable files under
+A runtime release is one self-contained binary per platform
+(macOS and Linux on amd64 and arm64, Windows on amd64), built from private source.
+The release operator delivers each version as immutable files under
 `https://orkmeter.com/releases/copilot-vscode/<version>/`, with a
 `manifest.json` that lists every binary's size and SHA-256.
 

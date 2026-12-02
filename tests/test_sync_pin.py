@@ -12,6 +12,8 @@ VERSION = "0.2.0"
 ROOT = sync_pin.BASE + VERSION + "/"
 NAMES = [f"ork-meter-copilot-vscode-runtime-{target}" + (".exe" if target.startswith("windows") else "")
          for target in sync_pin.REQUIRED]
+# A runtime no client requires: pinned when delivered, never a stand-in.
+OPTIONAL = "ork-meter-copilot-vscode-runtime-windows-arm64.exe"
 
 
 def release(names=NAMES, **changes):
@@ -49,7 +51,7 @@ class SyncPin(unittest.TestCase):
 
     def test_a_release_missing_a_platform_is_refused(self):
         with self.assertRaisesRegex(SystemExit, "no runtime for windows-amd64"):
-            pin(release(NAMES[:-1]))
+            pin(release(NAMES[:-1] + [OPTIONAL]))
 
     def test_a_package_that_is_not_a_runtime_binary_is_refused(self):
         with self.assertRaisesRegex(SystemExit, "not a runtime binary"):
@@ -60,7 +62,7 @@ class SyncPin(unittest.TestCase):
             pin(release(version="0.2.1"))
         served = release()
         manifest = json.loads(served[ROOT + "manifest.json"])
-        manifest["assets"][0]["client"] = "cursor"
+        manifest["assets"][0]["client"] = "codex"
         served[ROOT + "manifest.json"] = json.dumps(manifest).encode()
         with self.assertRaisesRegex(SystemExit, "is not a copilot-vscode 0.2.0 asset"):
             pin(served)
