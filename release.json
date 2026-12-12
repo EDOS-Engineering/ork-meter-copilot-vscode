@@ -1,0 +1,32 @@
+{
+  "version": "0.1.6",
+  "base": "https://orkmeter.com/releases/copilot-vscode/",
+  "commit": "ae245940398f40f142bdd6bf7025a6c56c819ec8",
+  "assets": {
+    "darwin-amd64": {
+      "file": "ork-meter-copilot-vscode-runtime-darwin-amd64",
+      "sha256": "a60fd917460dc3703a0855a1561cd1eac6300439b8a54ca20067efed62d96246",
+      "size": 15519008
+    },
+    "darwin-arm64": {
+      "file": "ork-meter-copilot-vscode-runtime-darwin-arm64",
+      "sha256": "bf8f6136578e23f56760db8c8fb62aef1210331dd40d0bef6c3e78987b715bdf",
+      "size": 14706178
+    },
+    "linux-amd64": {
+      "file": "ork-meter-copilot-vscode-runtime-linux-amd64",
+      "sha256": "de31a0575239d7123e96c01839ba2a7c0b8f03e8823b24757dbcd4c0a22af37e",
+      "size": 15761568
+    },
+    "linux-arm64": {
+      "file": "ork-meter-copilot-vscode-runtime-linux-arm64",
+      "sha256": "a21c3427c64878cf4901f8cbb2dd94518babd640205347ce4d21ab1c870676fe",
+      "size": 14876832
+    },
+    "windows-amd64": {
+      "file": "ork-meter-copilot-vscode-runtime-windows-amd64.exe",
+      "sha256": "c0b4cd1aedeac4bdb697541a9da51aa48e80e26b57880d6ddb5dc561c5ab2360",
+      "size": 15578112
+    }
+  }
+}
